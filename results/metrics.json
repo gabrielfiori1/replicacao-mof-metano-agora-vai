@@ -1,0 +1,21 @@
+{
+  "dataset_rows": 300,
+  "10_fold_cross_validation": {
+    "R2": 0.8128,
+    "RMSE": 17.3761,
+    "MAE": 11.1233,
+    "WAPE_percent": 14.0785
+  },
+  "train_split": {
+    "R2": 0.9704,
+    "RMSE": 6.9196,
+    "MAE": 4.6301,
+    "WAPE_percent": 5.8372
+  },
+  "test_split": {
+    "R2": 0.8548,
+    "RMSE": 15.1802,
+    "MAE": 9.5889,
+    "WAPE_percent": 12.3306
+  }
+}
